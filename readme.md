@@ -1,0 +1,7 @@
+# JS0 Java Katas
+
+A collection of short Java programming katas.
+
+## Katas
+
+- [KATA0 — Count Vowels](./KATA0)
