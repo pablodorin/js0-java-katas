@@ -6,3 +6,4 @@ A collection of short Java programming katas.
 
 - [KATA0 — Count Vowels](./KATA0)
 - [KATA1 — FizzBuzz] (./KATA1)
+- [KATA2 — PalindromeChecker] (./KATA2)
