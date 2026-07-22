@@ -5,3 +5,4 @@ A collection of short Java programming katas.
 ## Katas
 
 - [KATA0 — Count Vowels](./KATA0)
+- [KATA1 — FizzBuzz] (./KATA1)
